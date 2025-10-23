@@ -1,0 +1,112 @@
+/* start global css */
+@import url(https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap);
+*{
+    margin: 0;
+    padding: 0;
+    outline: none;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Cairo", sans-serif;
+}
+a{
+    text-decoration: none;
+}
+.clear{
+    clear: both;
+} 
+/*  end global css */
+/* start contant css */
+.basic {
+    width: 100%;
+    max-width: 800px;
+    margin: 50px auto;
+    border: 1px solid rgb(0, 0, 0,0.2);
+    padding-left: 70px;
+    padding-bottom: 20px;
+    padding-top: 15px;
+    overflow: hidden;
+    background-color: rgb(255, 255, 255);
+    /* -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -o-border-radius: 10px;
+    -ms-border-radius: 10px; */
+    border-radius: 10px;
+    box-shadow: 0 0 10px 7px rgb(0, 0, 0,0.3);
+
+    
+}
+.title {
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    
+}
+.title p {
+    color: #666;
+    font-size: 13px;
+}
+.box {
+    float: left;
+    width: 25%;
+    min-width: 100px;
+    margin: 10px;
+    position: relative;
+    
+    
+}
+.box img {
+    display: block;
+    width: 100%;
+    height: 170px;
+    border: 1px solid #cfd;
+    cursor: pointer;
+    object-fit: cover;
+    display: block;
+    border-radius: 6px;
+}
+.toggle {
+    display: none;
+}
+.box .a-box1 {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    border: 1px solid #aaa;
+    background-color: rgba(0, 0, 0,0.4);
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow-y: auto;
+    opacity: 0;
+    transition: opacity 0.3s;
+    overflow: hidden;
+    font-size: 10px;
+}
+.box:hover .a-box1{
+    opacity: 1;
+}
+.box img:hover{
+    transform: scale(1.05);
+}
+.box:hover{
+    border-radius: 10px;
+    box-shadow: 0 0 10px 7px rgb(0, 0, 0,0.4);    
+}
+.box .a-box1::before{
+    content: "";
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    right: 3px;
+    bottom: 3px;
+    pointer-events: none;
+    
+}
